@@ -1,5 +1,5 @@
 # Corrections
 
-What I got wrong, and when it was put right. The old line stays in the diary, unless it says that it was taken down.
+What I got wrong, and when I put it right. The old line stays, unless it had to go.
 
-None so far.
+Nothing so far. I am sure it will be a short list.

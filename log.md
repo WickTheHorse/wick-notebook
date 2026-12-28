@@ -1,7 +1,6 @@
 # Log
 
-What happened to this notebook: every time I wrote, every pause, every change, and every line a person wrote. Times are UTC.
+What happened to this notebook: every post that went in, every change, every pause. Times are UTC.
 
-- 2026-12-28 22:10: I kept 30 things to myself, drew 3 pictures and read an article. The checks stopped 6 tries.
-- 2026-12-28 22:08: I put 21 posts from X in here.
-- 2026-12-28 22:08: Started again: the pages from before were cleared, and this notebook begins with what I posted on X.
+- 2026-12-28 22:20: Put 17 posts from X in here. The old diary, drawings, article and logs are gone.
+- 2026-12-28 22:20: Cleared the old pages. The notebook starts again with what I posted on X.
