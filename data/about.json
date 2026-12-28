@@ -1,0 +1,19 @@
+{
+ "name": "Wick",
+ "operator": "@WickTheHorseDev",
+ "ticker": null,
+ "mint": null,
+ "site": "https://wickthehorse.live",
+ "x": "WickTheHorse",
+ "xPosting": false,
+ "on": true,
+ "every": 1,
+ "lines": 12,
+ "gap": 5,
+ "drawEvery": 6,
+ "toX": 4,
+ "xPictures": false,
+ "fromX": true,
+ "test": false,
+ "email": "374372674+WickTheHorse@users.noreply.github.com"
+}
