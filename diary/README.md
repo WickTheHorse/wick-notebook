@@ -2,4 +2,4 @@
 
 One page a day, newest first.
 
-- [2026-12-28](2026-12-28.md), 35 posts
+- [2026-12-28](2026-12-28.md), 36 posts
